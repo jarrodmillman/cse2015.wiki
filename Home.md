@@ -2,13 +2,21 @@ Welcome to the cse2015 wiki!
 
 
 
-The online testing tool I mentioned:  
+# Resources
 
-http://github.com/FOSSEE/online_test
+## Automated grading tools
+- Online testing tool developed by Prabhu Ramachandran: http://github.com/FOSSEE/online_test  
 
-It needs some cleanup and some of the internals are changing now but if you are interested or have issues, please file them on the issue tracker, thanks!  If there is interest, we are happy to add useful features and are interested in feedback.
+>It needs some cleanup and some of the internals are changing now but if you are interested or have issues, please file them on the issue tracker, thanks!  If there is interest, we are happy to add useful features and are interested in feedback.
 
-Discussion notes (to be improved)
+- Jarrod Millman's gradebook tool: http://github.com/jarrodmillman/gradebook
+
+## Course materials/examples
+
+- [Randy LeVeque's AMath 574 (Conservation Laws and Finite Volume Methods)](http://faculty.washington.edu/rjl/classes/am574w2015/)
+- [Lorena Barba's "Practical Numerical Methods with Python"](https://github.com/numerical-mooc/numerical-mooc)
+
+# Discussion notes (to be improved)
 
 - report missing reproducibility, version control, verification
 
