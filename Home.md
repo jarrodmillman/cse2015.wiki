@@ -11,9 +11,14 @@ Welcome to the cse2015 wiki!
 
 - Jarrod Millman's gradebook tool: http://github.com/jarrodmillman/gradebook
 
+- [virtual-classroom](https://github.com/hplgit/virtual-classroom)  to assist with peer review
+
+- [nbgrader](https://github.com/jupyter/nbgrader) to facilitate grading notebooks
+
 ## Course materials/examples
 
-- [Randy LeVeque's AMath 574 (Conservation Laws and Finite Volume Methods)](http://faculty.washington.edu/rjl/classes/am574w2015/)
+- [Randy LeVeque's AMath 574](http://faculty.washington.edu/rjl/classes/am574w2015/)  (Conservation Laws and Finite Volume Methods)
+  [group projects / repositories](http://faculty.washington.edu/rjl/classes/am574w2015/project_presentations.html)
 - [Lorena Barba's "Practical Numerical Methods with Python"](https://github.com/numerical-mooc/numerical-mooc)
 
 # Discussion notes (to be improved)
