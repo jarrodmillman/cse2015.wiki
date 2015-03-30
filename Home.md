@@ -1,6 +1,7 @@
 Welcome to the cse2015 wiki!
 
-
+* [Jarrod Millman's slides](https://github.com/jarrodmillman/cse2015/blob/master/slides/ms78-millman.pdf)
+* [Randy LeVeque's slides](https://github.com/jarrodmillman/cse2015/blob/master/slides/ms78-leveque.pdf)
 
 # Resources
 
