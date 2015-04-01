@@ -2,6 +2,7 @@ Welcome to the cse2015 wiki!
 
 * [Jarrod Millman's slides](https://github.com/jarrodmillman/cse2015/blob/master/slides/ms78-millman.pdf)
 * [Randy LeVeque's slides](https://github.com/jarrodmillman/cse2015/blob/master/slides/ms78-leveque.pdf)
+* [Lorena Barba's slides](http://figshare.com/articles/Teaching_Computational_Thinking_to_Engineers/1363841)
 
 # Resources
 
